@@ -29,6 +29,22 @@ Se você só quer testar a partir desta pasta:
 /plugin install design-pack@natdesigner-design-pack
 ```
 
+## Já tem alguma dessas skills instalada?
+
+Instalar o plugin **não quebra nada** — é seguro. Mas se você já tinha uma destas
+skills solta em `~/.claude/skills/` (instalada na mão ou via `npx skills add`), ela
+vai ficar **duplicada**: o Claude Code passa a ver duas skills com o mesmo nome
+(uma sua + uma do plugin) e pode avisar de conflito, escolhendo uma delas pra usar.
+
+Não dá erro, mas pra evitar confusão escolha uma fonte só. O mais prático é manter
+pelo plugin e remover a versão solta:
+
+```
+rm -rf ~/.claude/skills/NOME-DA-SKILL
+```
+
+Assim você atualiza tudo de uma vez com `/plugin marketplace update`.
+
 ## Como atualizar
 
 ```
