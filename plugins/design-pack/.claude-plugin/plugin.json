@@ -1,0 +1,18 @@
+{
+  "name": "design-pack",
+  "version": "1.0.0",
+  "description": "Pacote de skills de design da Kosmos: polish de UI, inteligência de UI/UX para web e mobile, refino de interfaces frontend e direção de design anti-genérico para landing pages e redesigns.",
+  "author": {
+    "name": "Nathalia",
+    "email": "natdesigner7@gmail.com"
+  },
+  "keywords": [
+    "design",
+    "ui",
+    "ux",
+    "frontend",
+    "landing-page",
+    "design-system"
+  ],
+  "license": "MIT"
+}
